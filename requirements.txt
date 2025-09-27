@@ -1,0 +1,3 @@
+# Tkinter, Python standart kütüphanesi ile gelir
+# Python 3.x yüklü olmalı
+tk
